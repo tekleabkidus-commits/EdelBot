@@ -1,1 +1,1 @@
-<div class="kb-logo"><span>E</span><div>Edel Bot<small>Audience studio</small></div></div>
+<span class="kb-brand"><i>E</i>Edel Bot</span>
